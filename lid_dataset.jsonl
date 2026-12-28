@@ -1,0 +1,350 @@
+{"tokens": ["dei", "meeting-la", "late-aa", "varuvaan", "bro", "!"], "labels": ["TA-ROM", "MIXED", "MIXED", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["iniku", "officela", "romba", "work", "iruku", "bro"], "labels": ["TA-ROM", "MIXED", "TA-ROM", "EN", "TA-ROM", "EN"]}
+{"tokens": ["2026", "project", "review", "10", "am", "start", "aagum", "."], "labels": ["NE/SYM", "EN", "EN", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["naalaiku", "college-ku", "8", "am", "poganum", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["bus-la", "traffic", "romba", "jaasthi", "iruku", "!"], "labels": ["MIXED", "EN", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "file-a", "evening", "kulla", "send", "pannu", "."], "labels": ["TA-ROM", "MIXED", "EN", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["dinner-ku", "enna", "sapda", "porom", "?"], "labels": ["MIXED", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["train", "9", ":", "30", "pm", "platform", "2-la", "varum", "."], "labels": ["EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["friend-oda", "bike", "service-ku", "kuduthuten", "."], "labels": ["MIXED", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["exam-ku", "innum", "3", "days", "dhaan", "iruku", "."], "labels": ["MIXED", "MIXED", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["laptop-la", "battery", "charge", "romba", "low-aa", "iruku", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["avan", "office-lerndhu", "7", "pm", "kelambuvaan", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["coffee", "shop-la", "wait", "panren", ",", "seekiram", "vaa", "."], "labels": ["EN", "MIXED", "EN", "TA-ROM", "NE/SYM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Chennai-la", "iniku", "mazhai", "romba", "nalla", "peyyudhu", "."], "labels": ["MIXED", "TA-ROM", "TA-ROM", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["nee", "report-a", "mail-la", "anupitaaya", "?"], "labels": ["EN", "MIXED", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["presentation", "slide-la", "5", "points", "add", "pannanum", "."], "labels": ["EN", "MIXED", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["phone-a", "silent", "mode-la", "podu", "please", "."], "labels": ["MIXED", "EN", "MIXED", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["weekend-ku", "Madurai", "trip", "plan", "pannalaama", "?"], "labels": ["MIXED", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["class-la", "attendance", "romba", "strict-aa", "edukuranga", "."], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["lunch", "break", "1", ":", "15", "pm", "start", "aagum", "."], "labels": ["EN", "EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["assignment", "submit", "panna", "last", "date", "tomorrow", "."], "labels": ["EN", "EN", "EN", "EN", "EN", "EN", "NE/SYM"]}
+{"tokens": ["brother", "hostel-la", "irundhu", "vandhutaan", "."], "labels": ["EN", "MIXED", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["supermarket-la", "milk", ",", "bread", ",", "eggs", "vaangitu", "vaa", "."], "labels": ["MIXED", "EN", "NE/SYM", "EN", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["interview-ku", "formal", "shirt", "pottutu", "po", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["wifi", "connection", "office-la", "romba", "slow-aa", "iruku", "."], "labels": ["EN", "EN", "MIXED", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["movie", "tickets", "2", "book", "panniten", "evening", "show-ku", "."], "labels": ["EN", "EN", "NE/SYM", "EN", "TA-ROM", "EN", "MIXED", "NE/SYM"]}
+{"tokens": ["amma", "kitchen-la", "dosa", "suttutu", "irukaanga", "."], "labels": ["EN", "MIXED", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["appadi", "solla", "koodadhu", "bro", ",", "thappu", "."], "labels": ["TA-ROM", "MIXED", "TA-ROM", "EN", "NE/SYM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "code-la", "oru", "chinnatha", "bug", "iruku", "."], "labels": ["TA-ROM", "MIXED", "TA-ROM", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["team", "meeting", "online-la", "zoom-la", "nadakum", "."], "labels": ["EN", "EN", "MIXED", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["hospital-ku", "appa-va", "kootitu", "poganum", "."], "labels": ["MIXED", "MIXED", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["park-la", "morning", "walk", "pona", "fresh-aa", "irukum", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["library-la", "2", "books", "return", "panna", "marandhuten", "."], "labels": ["MIXED", "NE/SYM", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["charger", "bag-la", "dhaan", "iruku", ",", "eduthuko", "."], "labels": ["EN", "MIXED", "TA-ROM", "TA-ROM", "NE/SYM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["highway-la", "speed", "limit", "80", "km", "dhaan", "."], "labels": ["MIXED", "EN", "EN", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["bank", "account", "statement", "download", "panniten", "."], "labels": ["EN", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["room-la", "fan", "off", "panni", "AC", "podu", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["delivery", "boy", "gate", "kitta", "wait", "panraan", "."], "labels": ["EN", "EN", "EN", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["birthday", "party", "6", "pm", "start", "aagum", ",", "miss", "pannadha", "!"], "labels": ["EN", "EN", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["guitar", "class", "saturday", "morning", "10", "am", "iruku", "."], "labels": ["EN", "EN", "EN", "EN", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["canteen-la", "tea", "romba", "super-aa", "irukum", "."], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["password-a", "yaarkittayum", "share", "panna", "koodadhu", "."], "labels": ["MIXED", "TA-ROM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["metro", "station", "kitta", "auto", "kidaikuma", "?"], "labels": ["EN", "EN", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["weather", "iniku", "romba", "pleasant-aa", "iruku", "."], "labels": ["EN", "TA-ROM", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["keyboard-la", "space", "bar", "work", "aagala", "."], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["photos", "ellam", "drive", "folder-la", "upload", "panniten", "."], "labels": ["EN", "TA-ROM", "EN", "MIXED", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["doctor", "appointment", "4", ":", "30", "pm", "fix", "panniruken", "."], "labels": ["EN", "EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["shop", "open", "pannitu", "call", "panren", "."], "labels": ["EN", "EN", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["cricket", "match", "7", ":", "30", "pm", "live-la", "varudhu", "."], "labels": ["EN", "EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["gym-ku", "poga", "iniku", "konjam", "somberi-aa", "iruku", "."], "labels": ["MIXED", "TA-ROM", "TA-ROM", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["fridge-la", "cold", "water", "bottle", "iruka", "?"], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["passport", "renewal", "online-la", "apply", "panniten", "."], "labels": ["EN", "EN", "MIXED", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["semester", "results", "next", "week", "Monday", "varum", "."], "labels": ["EN", "EN", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["hotel", "room", "AC", "clean-aa", "illa", "."], "labels": ["EN", "EN", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["notebook-la", "important", "notes", "ezhudhi", "vechuken", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["signal-la", "green", "light", "vandhadhum", "kelambalaam", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["headphones-la", "sound", "oru", "side", "dhaan", "varudhu", "."], "labels": ["MIXED", "EN", "TA-ROM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["uncle", "Coimbatore-la", "irundhu", "iniku", "varuvaanga", "."], "labels": ["EN", "MIXED", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["resume-la", "Python", "score", "75", "%", "add", "pannu", "."], "labels": ["MIXED", "EN", "EN", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["traffic", "police", "helmet", "illana", "fine", "poduvaanga", "."], "labels": ["EN", "EN", "EN", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["group", "chat-la", "location", "pin", "send", "panniten", "."], "labels": ["EN", "MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["breakfast-ku", "idli", "sambhar", "romba", "pudikum", "."], "labels": ["MIXED", "TA-ROM", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["printer-la", "paper", "jam", "aayiduchu", "bro", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["flight", "boarding", "5", ":", "45", "am", "start", "aagum", "."], "labels": ["EN", "EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["manager", "leave", "request", "approve", "pannitaaru", "."], "labels": ["EN", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["watch-oda", "strap", "cut", "aayiduchu", ",", "maathanum", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "NE/SYM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["temple", "festival-ku", "crowd", "romba", "irukum", "."], "labels": ["EN", "MIXED", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["calculator", "exam", "hall-ku", "allow", "pannuvaangala", "?"], "labels": ["EN", "EN", "MIXED", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["data", "pack", "iniku", "night", "expire", "aagudhu", "."], "labels": ["EN", "EN", "TA-ROM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["kitchen", "table-la", "keys", "vechuruken", "."], "labels": ["EN", "MIXED", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["project", "demo", "Friday", "2", "pm", "college", "lab-la", "."], "labels": ["EN", "EN", "EN", "NE/SYM", "EN", "EN", "MIXED", "NE/SYM"]}
+{"tokens": ["umbrella", "eduthutu", "po", ",", "evening", "mazhai", "varum", "."], "labels": ["EN", "TA-ROM", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["parcel", "tracking", "link", "message-la", "vandhuchu", "."], "labels": ["EN", "EN", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["mouse", "pad-la", "dust", "romba", "serndhiruku", "."], "labels": ["EN", "MIXED", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["beach-la", "sunset", "paaka", "romba", "nalla", "irukum", "."], "labels": ["MIXED", "EN", "TA-ROM", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["salary", "credit", "aagala", "innum", ",", "check", "pannanum", "."], "labels": ["EN", "EN", "TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["juice", "shop-la", "2", "lemon", "soda", "order", "pannu", "."], "labels": ["EN", "MIXED", "NE/SYM", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["syllabus-la", "4", "units", "mudichuten", "."], "labels": ["MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["charger", "cable-la", "damage", "iruku", ",", "pudhusu", "vaanganum", "."], "labels": ["EN", "MIXED", "EN", "TA-ROM", "NE/SYM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["alarm", "6", "am", "vechurundhen", ",", "aana", "ezhundhirikala", "."], "labels": ["EN", "NE/SYM", "EN", "TA-ROM", "NE/SYM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["restaurant-la", "table", "reserve", "panna", "vendiyadhu", "iruku", "."], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["laptop", "screen", "brightness", "konjam", "kammi", "pannu", "."], "labels": ["EN", "EN", "EN", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["server", "restart", "panna", "5", "minutes", "aagum", "."], "labels": ["EN", "EN", "EN", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["taxi", "fare", "350", "rupees", "aachu", "airport-ku", "."], "labels": ["EN", "EN", "NE/SYM", "EN", "TA-ROM", "MIXED", "NE/SYM"]}
+{"tokens": ["shirt", "collar-la", "ink", "karai", "padudhu", "."], "labels": ["EN", "MIXED", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["database", "backup", "daily", "night", "run", "aagum", "."], "labels": ["EN", "EN", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["college", "fest-la", "dance", "competition", "iruku", "."], "labels": ["EN", "MIXED", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["shoes", "clean", "pannitu", "rack-la", "vai", "."], "labels": ["EN", "EN", "TA-ROM", "MIXED", "EN", "NE/SYM"]}
+{"tokens": ["water", "can", "2", "order", "pannanum", "iniku", "."], "labels": ["EN", "EN", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["mirror-la", "sticker", "ottiruku", ",", "eduthuru", "."], "labels": ["MIXED", "EN", "TA-ROM", "NE/SYM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["bill", "amount", "1250", "rupees", "split", "pannalaam", "."], "labels": ["EN", "EN", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["balcony-la", "thuni", "kaayudhu", ",", "mazhai", "vandhaa", "edu", "."], "labels": ["MIXED", "TA-ROM", "TA-ROM", "NE/SYM", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["interview", "link", "email-la", "vandhiruku", "check", "pannu", "."], "labels": ["EN", "EN", "MIXED", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["timetable", "change", "aayiduchu", ",", "group-la", "paaru", "."], "labels": ["EN", "EN", "TA-ROM", "NE/SYM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["biscuit", "packet", "pantry-la", "iruku", "eduthuko", "."], "labels": ["EN", "EN", "MIXED", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["software", "update", "panna", "15", "minutes", "agum", "."], "labels": ["EN", "EN", "EN", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Puducherry", "beach", "road", "walk", "poga", "nalla", "irukum", "."], "labels": ["NE/SYM", "EN", "EN", "EN", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["guitar", "string", "oru", "onnu", "cut", "aayiduchu", "."], "labels": ["EN", "EN", "TA-ROM", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["document", "scan", "pannitu", "PDF-aa", "anuppu", "."], "labels": ["EN", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["power", "cut", "2", "pm", "irundhu", "4", "pm", "varaikum", "."], "labels": ["EN", "EN", "NE/SYM", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["bus", "lab", "kitta", "9", ":", "15", "am", "reach", "aagum", "."], "labels": ["EN", "EN", "TA-ROM", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Nagercoil-la", "iniku", "weather", "romba", "nalla", "iruku", "."], "labels": ["MIXED", "TA-ROM", "EN", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["naan", "mall-lerndhu", "4", "pm", "vandhuduven", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "file-ku", "50", "pages", "dhaan", "iruku", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["please", "invoice-a", "drive-la", "upload", "pannu", "."], "labels": ["EN", "MIXED", "MIXED", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Salem", "trip", "weekend", "plan", "pannalaama", "?"], "labels": ["NE/SYM", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["iniku", "form", "submit", "panna", "last", "chance", "."], "labels": ["TA-ROM", "EN", "EN", "EN", "EN", "EN", "NE/SYM"]}
+{"tokens": ["class", "8", ":", "30", "pm", "mudiyum", ",", "appuram", "pesalaam", "."], "labels": ["EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["naan", "college-lerndhu", "7", ":", "30", "am", "vandhuduven", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["auto-la", "canteen-ku", "120", "rupees", "aachu", "."], "labels": ["MIXED", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["ppt-la", "chinna", "error", "iruku", ",", "check", "pannu", "."], "labels": ["MIXED", "TA-ROM", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["laptop-la", "file", "open", "panna", "mudiyala", "."], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Monday", "hostella", "romba", "work", "iruku", "bro", "."], "labels": ["EN", "MIXED", "TA-ROM", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["mobile-la", "ppt", "download", "aagala", "bro", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["train", "Trichy-lerndhu", "8", ":", "30", "pm", "varudhu", "."], "labels": ["EN", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["lunch-ku", "station", "pakkam", "hotel-ku", "polama", "?"], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "link-a", "Vinodh", "kitta", "Friday", "kudu", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "TA-ROM", "EN", "EN", "NE/SYM"]}
+{"tokens": ["laptop-la", "code", "open", "panna", "mudiyala", "."], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["bus", "library", "kitta", "7", ":", "30", "am", "reach", "aagum", "."], "labels": ["EN", "EN", "TA-ROM", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["iniku", "code", "submit", "panna", "last", "chance", "."], "labels": ["TA-ROM", "EN", "EN", "EN", "EN", "EN", "NE/SYM"]}
+{"tokens": ["exam", "Wednesday", "iruku", ",", "ppt", "padichitiya", "?"], "labels": ["EN", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["mall-la", "25", "members", "wait", "panraanga", "."], "labels": ["MIXED", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["exam", "inniku", "iruku", ",", "report", "padichitiya", "?"], "labels": ["EN", "TA-ROM", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["rombha", "thanks", "bro", ",", "code", "romba", "useful-aa", "iruku", "!"], "labels": ["TA-ROM", "EN", "EN", "NE/SYM", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["avanga", "Nagercoil-la", "Sunday", "stay", "panraanga", "."], "labels": ["TA-ROM", "MIXED", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Sunday", "meeting", "2", ":", "30", "pm", "start", "aagum", ",", "ready-aa", "iru", "."], "labels": ["EN", "EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["eppo", "college-ku", "povom", "?", "6", "am", "okay-va", "?"], "labels": ["TA-ROM", "MIXED", "TA-ROM", "NE/SYM", "NE/SYM", "EN", "MIXED", "NE/SYM"]}
+{"tokens": ["Priya", "bike-la", "office-ku", "8", ":", "30", "pm", "poitaan", "."], "labels": ["NE/SYM", "MIXED", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Saturday", "collegela", "romba", "work", "iruku", "bro", "."], "labels": ["EN", "MIXED", "TA-ROM", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["train", "Kanyakumari-lerndhu", "9", ":", "15", "am", "varudhu", "."], "labels": ["EN", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "report-a", "Vinodh", "kitta", "Wednesday", "kudu", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "TA-ROM", "EN", "EN", "NE/SYM"]}
+{"tokens": ["Friday", "meeting", "8", "am", "start", "aagum", ",", "ready-aa", "iru", "."], "labels": ["EN", "EN", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["iniku", "report", "submit", "panna", "last", "chance", "."], "labels": ["TA-ROM", "EN", "EN", "EN", "EN", "EN", "NE/SYM"]}
+{"tokens": ["indha", "notes-ku", "32", "pages", "dhaan", "iruku", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["office-la", "wifi", "romba", "slow-aa", "iruku", "."], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "file-a", "Kavya", "kitta", "Wednesday", "kudu", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "TA-ROM", "EN", "EN", "NE/SYM"]}
+{"tokens": ["Meena", "bike-la", "hospital-ku", "6", "am", "poitaan", "."], "labels": ["NE/SYM", "MIXED", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["link-la", "chinna", "error", "iruku", ",", "check", "pannu", "."], "labels": ["MIXED", "TA-ROM", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Kavya", "bike-la", "office-ku", "1", "pm", "poitaan", "."], "labels": ["NE/SYM", "MIXED", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["mobile-la", "ticket", "download", "aagala", "bro", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["exam", "Saturday", "iruku", ",", "link", "padichitiya", "?"], "labels": ["EN", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Puducherry-la", "iniku", "weather", "romba", "nalla", "iruku", "."], "labels": ["MIXED", "TA-ROM", "EN", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["code-la", "chinna", "error", "iruku", ",", "check", "pannu", "."], "labels": ["MIXED", "TA-ROM", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["exam", "Sunday", "iruku", ",", "form", "padichitiya", "?"], "labels": ["EN", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Madurai-la", "iniku", "weather", "romba", "nalla", "iruku", "."], "labels": ["MIXED", "TA-ROM", "EN", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Tuesday", "morning", "9", ":", "15", "am", "gym-ku", "poganum", "."], "labels": ["EN", "EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["avanga", "Nagercoil-la", "iniku", "stay", "panraanga", "."], "labels": ["TA-ROM", "MIXED", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["train", "Kanyakumari-lerndhu", "4", "pm", "varudhu", "."], "labels": ["EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["bus", "lab", "kitta", "4", "pm", "reach", "aagum", "."], "labels": ["EN", "EN", "TA-ROM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["server", "6", "am", "down", "aayiduchu", ",", "wait", "pannu", "."], "labels": ["EN", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["bank-la", "AC", "romba", "cool-aa", "iruku", "."], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Kavya", "naalaiku", "leave-la", "irukaaru", "."], "labels": ["NE/SYM", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Karthik", "Friday", "lab-ku", "10", "pm", "kelambuvaanga", "."], "labels": ["NE/SYM", "EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["eppo", "clg-ku", "povom", "?", "1", "pm", "okay-va", "?"], "labels": ["TA-ROM", "MIXED", "TA-ROM", "NE/SYM", "NE/SYM", "EN", "MIXED", "NE/SYM"]}
+{"tokens": ["Monday", "meeting", "10", "pm", "start", "aagum", ",", "ready-aa", "iru", "."], "labels": ["EN", "EN", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Tuesday", "meeting", "7", ":", "30", "am", "start", "aagum", ",", "ready-aa", "iru", "."], "labels": ["EN", "EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["apdi", "panna", "koodadhu", "Arun", ",", "correct-aa", "pannu", "."], "labels": ["TA-ROM", "EN", "TA-ROM", "NE/SYM", "NE/SYM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Suresh", "bike-la", "office-ku", "5", ":", "45", "pm", "poitaan", "."], "labels": ["EN", "MIXED", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["mobile-la", "resume", "download", "aagala", "bro", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["Friday", "officela", "romba", "work", "iruku", "bro", "."], "labels": ["EN", "MIXED", "TA-ROM", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["manager", "code-a", "8", ":", "30", "pm", "review", "pannuvaaru", "."], "labels": ["EN", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Divya", "naalaiku", "leave-la", "irukaaru", "."], "labels": ["NE/SYM", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Saturday", "morning", "2", ":", "30", "pm", "gym-ku", "poganum", "."], "labels": ["EN", "EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["market-la", "wifi", "romba", "slow-aa", "iruku", "."], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["class", "7", "pm", "mudiyum", ",", "appuram", "pesalaam", "."], "labels": ["EN", "NE/SYM", "EN", "TA-ROM", "NE/SYM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Ravi-oda", "report", "innum", "mail-la", "varala", "."], "labels": ["MIXED", "EN", "MIXED", "MIXED", "MIXED", "NE/SYM"]}
+{"tokens": ["Kavya", "Friday", "leave-la", "irukaaru", "."], "labels": ["NE/SYM", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Vinodh", "Sunday", "hostel-la", "8", "am", "varuvaan", "."], "labels": ["NE/SYM", "EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["server", "8", "am", "down", "aayiduchu", ",", "wait", "pannu", "."], "labels": ["EN", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["server", "5", ":", "45", "pm", "down", "aayiduchu", ",", "wait", "pannu", "."], "labels": ["EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Kanyakumari", "weather", "report", "romba", "hot-aa", "iruku", "."], "labels": ["NE/SYM", "EN", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Vijay", "report-a", "print", "eduthu", "vechutaaru", "."], "labels": ["EN", "MIXED", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Sunday", "morning", "11", ":", "30", "am", "gym-ku", "poganum", "."], "labels": ["EN", "EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Priya-oda", "report", "innum", "mail-la", "varala", "."], "labels": ["MIXED", "EN", "MIXED", "MIXED", "MIXED", "NE/SYM"]}
+{"tokens": ["Divya", "iniku", "leave-la", "irukaaru", "."], "labels": ["NE/SYM", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["laptop-la", "ticket", "open", "panna", "mudiyala", "."], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Divya", "Sunday", "library-la", "1", "pm", "varuvaan", "."], "labels": ["NE/SYM", "EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "ticket-ku", "33", "pages", "dhaan", "iruku", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Arun", "naalaiku", "canteen-ku", "8", ":", "30", "pm", "kelambuvaanga", "."], "labels": ["NE/SYM", "TA-ROM", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["class", "5", ":", "45", "pm", "mudiyum", ",", "appuram", "pesalaam", "."], "labels": ["EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Kanyakumari", "trip", "iniku", "plan", "pannalaama", "?"], "labels": ["NE/SYM", "EN", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["mobile-la", "form", "download", "aagala", "bro", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["Suresh", "Sunday", "leave-la", "irukaaru", "."], "labels": ["EN", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["naan", "bank-lerndhu", "10", "pm", "vandhuduven", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Kavya", "Saturday", "clg-ku", "8", "am", "kelambuvaanga", "."], "labels": ["NE/SYM", "EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["password", "reset", "link", "Wednesday", "varum", "."], "labels": ["EN", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["snacks-ku", "clg", "canteen-la", "tea", "vaangalaam", "."], "labels": ["MIXED", "EN", "MIXED", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["password", "reset", "link", "weekend", "varum", "."], "labels": ["EN", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["eppo", "lab-ku", "povom", "?", "7", "pm", "okay-va", "?"], "labels": ["TA-ROM", "MIXED", "TA-ROM", "NE/SYM", "NE/SYM", "EN", "MIXED", "NE/SYM"]}
+{"tokens": ["Wednesday", "hospitalla", "romba", "work", "iruku", "bro", "."], "labels": ["EN", "MIXED", "TA-ROM", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["manager", "invoice-a", "7", ":", "30", "am", "review", "pannuvaaru", "."], "labels": ["EN", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["iniku", "photo", "submit", "panna", "last", "chance", "."], "labels": ["TA-ROM", "EN", "EN", "EN", "EN", "EN", "NE/SYM"]}
+{"tokens": ["class", "1", "pm", "mudiyum", ",", "appuram", "pesalaam", "."], "labels": ["EN", "NE/SYM", "EN", "TA-ROM", "NE/SYM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["eppo", "library-ku", "povom", "?", "9", ":", "15", "am", "okay-va", "?"], "labels": ["TA-ROM", "MIXED", "TA-ROM", "NE/SYM", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "MIXED", "NE/SYM"]}
+{"tokens": ["laptop-la", "notes", "open", "panna", "mudiyala", "."], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["canteen-la", "AC", "romba", "cool-aa", "iruku", "."], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["college-la", "37", "members", "wait", "panraanga", "."], "labels": ["MIXED", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["eppo", "bank-ku", "povom", "?", "2", ":", "30", "pm", "okay-va", "?"], "labels": ["TA-ROM", "MIXED", "TA-ROM", "NE/SYM", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "MIXED", "NE/SYM"]}
+{"tokens": ["naan", "lab-lerndhu", "10", "am", "vandhuduven", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["server", "8", ":", "30", "pm", "down", "aayiduchu", ",", "wait", "pannu", "."], "labels": ["EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["iniku", "video", "submit", "panna", "last", "chance", "."], "labels": ["TA-ROM", "EN", "EN", "EN", "EN", "EN", "NE/SYM"]}
+{"tokens": ["mobile-la", "video", "download", "aagala", "bro", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["Kavya", "form-a", "print", "eduthu", "vechutaaru", "."], "labels": ["NE/SYM", "MIXED", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["auto-la", "library-ku", "120", "rupees", "aachu", "."], "labels": ["MIXED", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["naalaiku", "hospitalla", "romba", "work", "iruku", "bro", "."], "labels": ["TA-ROM", "MIXED", "TA-ROM", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["rombha", "thanks", "bro", ",", "notes", "romba", "useful-aa", "iruku", "!"], "labels": ["TA-ROM", "EN", "EN", "NE/SYM", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["dei", "library-ku", "late-aa", "pogadha", "!"], "labels": ["TA-ROM", "MIXED", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Nagercoil", "trip", "weekend", "plan", "pannalaama", "?"], "labels": ["NE/SYM", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["market-la", "21", "members", "wait", "panraanga", "."], "labels": ["MIXED", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["password", "reset", "link", "Monday", "varum", "."], "labels": ["EN", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["avanga", "Puducherry-la", "Sunday", "stay", "panraanga", "."], "labels": ["TA-ROM", "MIXED", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Arun", "iniku", "market-la", "10", "am", "varuvaan", "."], "labels": ["NE/SYM", "TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["weekend", "morning", "10", "am", "gym-ku", "poganum", "."], "labels": ["EN", "EN", "NE/SYM", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["group-la", "form", "link", "share", "panniten", "!"], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["form-la", "chinna", "error", "iruku", ",", "check", "pannu", "."], "labels": ["MIXED", "TA-ROM", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["bus", "lab", "kitta", "8", ":", "30", "pm", "reach", "aagum", "."], "labels": ["EN", "EN", "TA-ROM", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "ticket-ku", "49", "pages", "dhaan", "iruku", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["mobile-la", "photo", "download", "aagala", "bro", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["Ravi", "bike-la", "bank-ku", "5", ":", "45", "pm", "poitaan", "."], "labels": ["EN", "MIXED", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["library-la", "33", "members", "wait", "panraanga", "."], "labels": ["MIXED", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Nagercoil", "trip", "Wednesday", "plan", "pannalaama", "?"], "labels": ["NE/SYM", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["please", "code-a", "drive-la", "upload", "pannu", "."], "labels": ["EN", "MIXED", "MIXED", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["iniku", "ticket", "submit", "panna", "last", "chance", "."], "labels": ["TA-ROM", "EN", "EN", "EN", "EN", "EN", "NE/SYM"]}
+{"tokens": ["Vijay", "Monday", "market-la", "6", "am", "varuvaan", "."], "labels": ["EN", "EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["class", "10", "pm", "mudiyum", ",", "appuram", "pesalaam", "."], "labels": ["EN", "NE/SYM", "EN", "TA-ROM", "NE/SYM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["snacks-ku", "lab", "canteen-la", "tea", "vaangalaam", "."], "labels": ["MIXED", "EN", "MIXED", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Vinodh", "inniku", "leave-la", "irukaaru", "."], "labels": ["NE/SYM", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["train", "Nagercoil-lerndhu", "11", ":", "30", "am", "varudhu", "."], "labels": ["EN", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Saturday", "morning", "8", "am", "gym-ku", "poganum", "."], "labels": ["EN", "EN", "NE/SYM", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["hospital-la", "AC", "romba", "cool-aa", "iruku", "."], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["eppo", "hostel-ku", "povom", "?", "10", "pm", "okay-va", "?"], "labels": ["TA-ROM", "MIXED", "TA-ROM", "NE/SYM", "NE/SYM", "EN", "MIXED", "NE/SYM"]}
+{"tokens": ["call", "pick", "panna", "late", "aayiduchu", "sorry", "."], "labels": ["EN", "EN", "EN", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["Divya", "bike-la", "college-ku", "7", ":", "30", "am", "poitaan", "."], "labels": ["NE/SYM", "MIXED", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Arun-oda", "form", "innum", "mail-la", "varala", "."], "labels": ["MIXED", "EN", "MIXED", "MIXED", "MIXED", "NE/SYM"]}
+{"tokens": ["class", "11", ":", "30", "am", "mudiyum", ",", "appuram", "pesalaam", "."], "labels": ["EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["rombha", "thanks", "bro", ",", "resume", "romba", "useful-aa", "iruku", "!"], "labels": ["TA-ROM", "EN", "EN", "NE/SYM", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Madurai", "trip", "naalaiku", "plan", "pannalaama", "?"], "labels": ["NE/SYM", "EN", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Ravi", "Wednesday", "canteen-ku", "10", "am", "kelambuvaanga", "."], "labels": ["EN", "EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Priya-oda", "ppt", "innum", "mail-la", "varala", "."], "labels": ["MIXED", "EN", "MIXED", "MIXED", "MIXED", "NE/SYM"]}
+{"tokens": ["Puducherry", "trip", "weekend", "plan", "pannalaama", "?"], "labels": ["NE/SYM", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["iniku", "notes", "submit", "panna", "last", "chance", "."], "labels": ["TA-ROM", "EN", "EN", "EN", "EN", "EN", "NE/SYM"]}
+{"tokens": ["indha", "form-ku", "42", "pages", "dhaan", "iruku", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["group-la", "notes", "link", "share", "panniten", "!"], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["eppo", "mall-ku", "povom", "?", "5", ":", "45", "pm", "okay-va", "?"], "labels": ["TA-ROM", "MIXED", "TA-ROM", "NE/SYM", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "MIXED", "NE/SYM"]}
+{"tokens": ["Arun", "iniku", "library-ku", "5", ":", "45", "pm", "kelambuvaanga", "."], "labels": ["NE/SYM", "TA-ROM", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["rombha", "thanks", "bro", ",", "link", "romba", "useful-aa", "iruku", "!"], "labels": ["TA-ROM", "EN", "EN", "NE/SYM", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["train", "Chennai-lerndhu", "10", "am", "varudhu", "."], "labels": ["EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["auto-la", "college-ku", "120", "rupees", "aachu", "."], "labels": ["MIXED", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["train", "Trichy-lerndhu", "8", "am", "varudhu", "."], "labels": ["EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["manager", "photo-a", "8", "am", "review", "pannuvaaru", "."], "labels": ["EN", "MIXED", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["lunch-ku", "canteen", "pakkam", "hotel-ku", "polama", "?"], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "link-ku", "26", "pages", "dhaan", "iruku", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["auto-la", "bank-ku", "120", "rupees", "aachu", "."], "labels": ["MIXED", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Vinodh", "Tuesday", "leave-la", "irukaaru", "."], "labels": ["NE/SYM", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Coimbatore-la", "iniku", "weather", "romba", "nalla", "iruku", "."], "labels": ["MIXED", "TA-ROM", "EN", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "notes-ku", "41", "pages", "dhaan", "iruku", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Suresh", "Saturday", "leave-la", "irukaaru", "."], "labels": ["EN", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Priya", "photo-a", "print", "eduthu", "vechutaaru", "."], "labels": ["NE/SYM", "MIXED", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["snacks-ku", "office", "canteen-la", "tea", "vaangalaam", "."], "labels": ["MIXED", "EN", "MIXED", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Suresh", "Tuesday", "clg-la", "4", "pm", "varuvaan", "."], "labels": ["EN", "EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Karthik", "Monday", "office-ku", "10", "pm", "kelambuvaanga", "."], "labels": ["NE/SYM", "EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Karthik", "Friday", "library-ku", "8", "am", "kelambuvaanga", "."], "labels": ["NE/SYM", "EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["report-la", "chinna", "error", "iruku", ",", "check", "pannu", "."], "labels": ["MIXED", "TA-ROM", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["apdi", "panna", "koodadhu", "Priya", ",", "correct-aa", "pannu", "."], "labels": ["TA-ROM", "EN", "TA-ROM", "NE/SYM", "NE/SYM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Ravi", "inniku", "market-ku", "1", "pm", "kelambuvaanga", "."], "labels": ["EN", "TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Salem", "weather", "report", "romba", "hot-aa", "iruku", "."], "labels": ["NE/SYM", "EN", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Kavya", "code-a", "print", "eduthu", "vechutaaru", "."], "labels": ["NE/SYM", "MIXED", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["server", "9", ":", "15", "am", "down", "aayiduchu", ",", "wait", "pannu", "."], "labels": ["EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["lunch-ku", "lab", "pakkam", "hotel-ku", "polama", "?"], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["avanga", "Kanyakumari-la", "inniku", "stay", "panraanga", "."], "labels": ["TA-ROM", "MIXED", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["group-la", "code", "link", "share", "panniten", "!"], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Vijay", "bike-la", "hospital-ku", "7", "pm", "poitaan", "."], "labels": ["EN", "MIXED", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["group-la", "link", "link", "share", "panniten", "!"], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["bank-la", "wifi", "romba", "slow-aa", "iruku", "."], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["class", "6", "am", "mudiyum", ",", "appuram", "pesalaam", "."], "labels": ["EN", "NE/SYM", "EN", "TA-ROM", "NE/SYM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["exam", "naalaiku", "iruku", ",", "link", "padichitiya", "?"], "labels": ["EN", "TA-ROM", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["lunch-ku", "clg", "pakkam", "hotel-ku", "polama", "?"], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Meena", "Tuesday", "leave-la", "irukaaru", "."], "labels": ["NE/SYM", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["password", "reset", "link", "naalaiku", "varum", "."], "labels": ["EN", "EN", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Priya", "report-a", "print", "eduthu", "vechutaaru", "."], "labels": ["NE/SYM", "MIXED", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "form-a", "Ravi", "kitta", "naalaiku", "kudu", "."], "labels": ["TA-ROM", "MIXED", "EN", "TA-ROM", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["laptop-la", "photo", "open", "panna", "mudiyala", "."], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["notes-la", "chinna", "error", "iruku", ",", "check", "pannu", "."], "labels": ["MIXED", "TA-ROM", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["auto-la", "hostel-ku", "120", "rupees", "aachu", "."], "labels": ["MIXED", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["hostel-la", "23", "members", "wait", "panraanga", "."], "labels": ["MIXED", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["please", "resume-a", "drive-la", "upload", "pannu", "."], "labels": ["EN", "MIXED", "MIXED", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["station-la", "AC", "romba", "cool-aa", "iruku", "."], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["snacks-ku", "bank", "canteen-la", "tea", "vaangalaam", "."], "labels": ["MIXED", "EN", "MIXED", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["college-la", "AC", "romba", "cool-aa", "iruku", "."], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["mobile-la", "report", "download", "aagala", "bro", "."], "labels": ["MIXED", "EN", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["Coimbatore", "trip", "Monday", "plan", "pannalaama", "?"], "labels": ["NE/SYM", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Coimbatore", "weather", "report", "romba", "hot-aa", "iruku", "."], "labels": ["NE/SYM", "EN", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Divya", "Wednesday", "leave-la", "irukaaru", "."], "labels": ["NE/SYM", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["snacks-ku", "canteen", "canteen-la", "tea", "vaangalaam", "."], "labels": ["MIXED", "EN", "MIXED", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["lunch-ku", "mall", "pakkam", "hotel-ku", "polama", "?"], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["manager", "code-a", "7", "pm", "review", "pannuvaaru", "."], "labels": ["EN", "MIXED", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Divya", "Wednesday", "library-ku", "9", ":", "15", "am", "kelambuvaanga", "."], "labels": ["NE/SYM", "EN", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["naan", "clg-lerndhu", "10", "am", "vandhuduven", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["bank-la", "40", "members", "wait", "panraanga", "."], "labels": ["MIXED", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["laptop-la", "ppt", "open", "panna", "mudiyala", "."], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Saturday", "morning", "10", "am", "gym-ku", "poganum", "."], "labels": ["EN", "EN", "NE/SYM", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["password", "reset", "link", "Friday", "varum", "."], "labels": ["EN", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Karthik", "iniku", "leave-la", "irukaaru", "."], "labels": ["NE/SYM", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Nagercoil", "weather", "report", "romba", "hot-aa", "iruku", "."], "labels": ["NE/SYM", "EN", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Arun", "Wednesday", "office-ku", "4", "pm", "kelambuvaanga", "."], "labels": ["NE/SYM", "EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Chennai", "trip", "inniku", "plan", "pannalaama", "?"], "labels": ["NE/SYM", "EN", "TA-ROM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["manager", "video-a", "10", "am", "review", "pannuvaaru", "."], "labels": ["EN", "MIXED", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Vijay-oda", "resume", "innum", "mail-la", "varala", "."], "labels": ["MIXED", "EN", "MIXED", "MIXED", "MIXED", "NE/SYM"]}
+{"tokens": ["bus", "station", "kitta", "7", "pm", "reach", "aagum", "."], "labels": ["EN", "EN", "TA-ROM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["bus", "mall", "kitta", "7", "pm", "reach", "aagum", "."], "labels": ["EN", "EN", "TA-ROM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Suresh-oda", "resume", "innum", "mail-la", "varala", "."], "labels": ["MIXED", "EN", "MIXED", "MIXED", "MIXED", "NE/SYM"]}
+{"tokens": ["Karthik", "Wednesday", "leave-la", "irukaaru", "."], "labels": ["NE/SYM", "EN", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "file-ku", "42", "pages", "dhaan", "iruku", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["laptop-la", "invoice", "open", "panna", "mudiyala", "."], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Salem-la", "iniku", "weather", "romba", "nalla", "iruku", "."], "labels": ["MIXED", "TA-ROM", "EN", "TA-ROM", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["manager", "photo-a", "8", ":", "30", "pm", "review", "pannuvaaru", "."], "labels": ["EN", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["train", "Kanyakumari-lerndhu", "6", "am", "varudhu", "."], "labels": ["EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Friday", "meeting", "4", "pm", "start", "aagum", ",", "ready-aa", "iru", "."], "labels": ["EN", "EN", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["avanga", "Puducherry-la", "Wednesday", "stay", "panraanga", "."], "labels": ["TA-ROM", "MIXED", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["manager", "video-a", "1", "pm", "review", "pannuvaaru", "."], "labels": ["EN", "MIXED", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Vinodh", "link-a", "print", "eduthu", "vechutaaru", "."], "labels": ["NE/SYM", "MIXED", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "photo-ku", "20", "pages", "dhaan", "iruku", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["exam", "Saturday", "iruku", ",", "invoice", "padichitiya", "?"], "labels": ["EN", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["iniku", "mallla", "romba", "work", "iruku", "bro", "."], "labels": ["TA-ROM", "MIXED", "TA-ROM", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["lunch-ku", "hospital", "pakkam", "hotel-ku", "polama", "?"], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Madurai", "weather", "report", "romba", "hot-aa", "iruku", "."], "labels": ["NE/SYM", "EN", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["password", "reset", "link", "Saturday", "varum", "."], "labels": ["EN", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Priya", "notes-a", "print", "eduthu", "vechutaaru", "."], "labels": ["NE/SYM", "MIXED", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["laptop-la", "video", "open", "panna", "mudiyala", "."], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["library-la", "wifi", "romba", "slow-aa", "iruku", "."], "labels": ["MIXED", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["video-la", "chinna", "error", "iruku", ",", "check", "pannu", "."], "labels": ["MIXED", "TA-ROM", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["dei", "hospital-ku", "late-aa", "pogadha", "!"], "labels": ["TA-ROM", "MIXED", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["rombha", "thanks", "bro", ",", "ppt", "romba", "useful-aa", "iruku", "!"], "labels": ["TA-ROM", "EN", "EN", "NE/SYM", "EN", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Nagercoil", "trip", "Saturday", "plan", "pannalaama", "?"], "labels": ["NE/SYM", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Kavya", "inniku", "leave-la", "irukaaru", "."], "labels": ["NE/SYM", "TA-ROM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["clg-la", "34", "members", "wait", "panraanga", "."], "labels": ["MIXED", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "ppt-a", "Vinodh", "kitta", "naalaiku", "kudu", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "TA-ROM", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["naan", "hospital-lerndhu", "7", ":", "30", "am", "vandhuduven", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["please", "video-a", "drive-la", "upload", "pannu", "."], "labels": ["EN", "MIXED", "MIXED", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["manager", "photo-a", "7", ":", "30", "am", "review", "pannuvaaru", "."], "labels": ["EN", "MIXED", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "photo-ku", "27", "pages", "dhaan", "iruku", "."], "labels": ["TA-ROM", "MIXED", "NE/SYM", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["exam", "Saturday", "iruku", ",", "ticket", "padichitiya", "?"], "labels": ["EN", "EN", "TA-ROM", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Meena", "form-a", "print", "eduthu", "vechutaaru", "."], "labels": ["NE/SYM", "MIXED", "EN", "TA-ROM", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Tuesday", "meeting", "2", ":", "30", "pm", "start", "aagum", ",", "ready-aa", "iru", "."], "labels": ["EN", "EN", "NE/SYM", "NE/SYM", "NE/SYM", "EN", "EN", "TA-ROM", "NE/SYM", "MIXED", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Kanyakumari", "trip", "Monday", "plan", "pannalaama", "?"], "labels": ["NE/SYM", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["indha", "form-a", "Ravi", "kitta", "Saturday", "kudu", "."], "labels": ["TA-ROM", "MIXED", "EN", "TA-ROM", "EN", "EN", "NE/SYM"]}
+{"tokens": ["Vinodh", "Wednesday", "hostel-la", "10", "am", "varuvaan", "."], "labels": ["NE/SYM", "EN", "MIXED", "NE/SYM", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["Sunday", "officela", "romba", "work", "iruku", "bro", "."], "labels": ["EN", "MIXED", "TA-ROM", "EN", "TA-ROM", "EN", "NE/SYM"]}
+{"tokens": ["laptop-la", "report", "open", "panna", "mudiyala", "."], "labels": ["MIXED", "EN", "EN", "EN", "TA-ROM", "NE/SYM"]}
+{"tokens": ["snacks-ku", "hostel", "canteen-la", "tea", "vaangalaam", "."], "labels": ["MIXED", "EN", "MIXED", "EN", "TA-ROM", "NE/SYM"]}

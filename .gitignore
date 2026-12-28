@@ -1,0 +1,7 @@
+tier2_lid_model/
+*.zip
+*.safetensors
+*.bin
+__pycache__/
+*.pyc
+.env
